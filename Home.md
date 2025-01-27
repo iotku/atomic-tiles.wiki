@@ -1,6 +1,6 @@
 Welcome to the atomic-tiles wiki!
 
-## Known Potential issues/workarounds
+# Known Potential issues/workarounds
 
 https://github.com/emersion/xdg-desktop-portal-wlr/wiki/%22It-doesn't-work%22-Troubleshooting-Checklist
 

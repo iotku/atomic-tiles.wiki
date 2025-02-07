@@ -19,3 +19,8 @@ https://github.com/emersion/xdg-desktop-portal-wlr/wiki/%22It-doesn't-work%22-Tr
 /etc/libvirt/network.conf
     
      firewall_backend  = "iptables"
+
+## IME support in Discord (And probably other Electron based apps) for sway
+
+    --enable-features=UseOzonePlatform --ozone-platform=wayland --enable-wayland-ime --wayland-text-input-version=3 
+
